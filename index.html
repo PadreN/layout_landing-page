@@ -1,0 +1,497 @@
+<!-- #region head -->
+<!doctype html>
+<html lang="en" class="page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link rel="icon" href="./assets/the-met-logo-cntCx_9q.png">
+    <title>THE MET</title>
+    <!-- #region fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Roboto&display=swap"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    >
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- #endregion -->
+    <script src="src/scripts/main.js" defer></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-4O87tAdS.css">
+  </head>
+  <!-- #endregion head -->
+  <body class="page__body">
+    <!-- #region header -->
+
+    <header class="header">
+      <div class="container">
+        <div class="top-bar">
+          <a href="#">
+            <img
+              src="data:image/png;base64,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"
+              alt="The MET Logo"
+              class="top-bar__logo"
+            />
+          </a>
+
+          <div class="top-bar__icons">
+            <div class="top-bar__phone">
+              <a href="tel:+1 212-535-7710" class="icon icon--phone"></a>
+
+              <div class="top-bar__contacts-tip">
+                <p>The Met Fifth Avenue</p>
+                <a class="top-bar__contacts-phone" href="tel:+1 212-535-7710">
+                  +1 212-535-7710
+                </a>
+
+                <div class="top-bar__contacts-tip-divider"></div>
+
+                <p>The Met Cloisters</p>
+                <a class="top-bar__contacts-phone" href="tel:+1 212-923-3700">
+                  +1 212-923-3700
+                </a>
+              </div>
+            </div>
+
+            <a href="#menu" class="icon icon--menu"></a>
+          </div>
+        </div>
+        <div class="header__center">
+          <h1 class="header__title">
+            Welcome
+            <br>
+            to The MET
+          </h1>
+        </div>
+      </div>
+    </header>
+
+    <aside class="page__menu menu" id="menu">
+      <div class="container">
+        <div class="top-bar menu__top">
+          <a href="#" class="top-bar__logo-link">
+            <img
+              src="data:image/png;base64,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"
+              alt="The MET Logo"
+              class="top-bar__logo"
+            />
+          </a>
+
+          <a href="#" class="icon icon--close"></a>
+        </div>
+        <div class="menu__content">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="#" class="nav__link">Home</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="#about-us" class="nav__link">About Us</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="#now-on-view" class="nav__link">Now on view</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="#explore-online" class="nav__link">Explore Online</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="#contacts" class="nav__link">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="contacts-info-menu">
+            <a href="#" class="contacts-info-menu__item">
+              The Met Fifth Avenue
+            </a>
+
+            <a href="tel:+1 212-535-7710" class="contacts-info-menu__phone">
+              +1 212-535-7710
+            </a>
+
+            <div class="contacts-info-menu__divider"></div>
+
+            <a href="#" class="contacts-info-menu__item">
+              The Met Cloisters
+            </a>
+
+            <a href="tel:+1 212-923-3700" class="contacts-info-menu__phone">
+              +1 212-923-3700
+            </a>
+
+            <a href="tel:+1 212-535-7710" class="contacts-info-menu__call">
+              Call to order
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- #endregion -->
+    <main class="main">
+      <div class="container"> <!-- dom елемент з обмеженням -->
+        <div class="main__content">
+          <!-- #region about-us -->
+
+          <section class="about-us" id="about-us">
+            <div class="about-us__labels">
+              <p class="about-us__placeholder">Plan your visit</p>
+
+              <h2 class="
+                about-us__title
+                section-title
+                section-title--align--left
+              ">
+                Museum hours
+              </h2>
+            </div>
+
+            <div class="about-us__blocks">
+              <div class="about-us__block">
+                <h3 class="about-us__name">The Met Fifth Avenue</h3>
+
+                <div class="about-us__content">
+                  <ul class="about-us__list about-us__list--bold">
+                    <li>10 am - 5 pm</li>
+                    <li>10 am - 9 pm</li>
+                    <li>Closed</li>
+                  </ul>
+
+                  <ul class="about-us__list">
+                    <li>Sun, Mon, Tue, Thu</li>
+                    <li>Fri, Sat</li>
+                    <li>Wen</li>
+                  </ul>
+                </div>
+
+                <p><strong>Closed on</strong></p>
+                <p>Thanksgiving Day, Dec 25, Jan 1, and the first Monday in May.</p>
+              </div>
+
+              <div class="about-us__divider"></div>
+
+              <div class="about-us__block">
+                <h3 class="about-us__name">The Met Cloisters</h3>
+
+                <div class="about-us__content">
+                  <ul class="about-us__list about-us__list--bold">
+                    <li>10 am – 4.30 pm</li>
+                    <li>Closed</li>
+                  </ul>
+
+                  <ul class="about-us__list">
+                    <li>Thu - Tue</li>
+                    <li>Wen</li>
+                  </ul>
+                </div>
+
+                <p><strong>Closed on</strong></p>
+                <p>Thanksgiving Day, Dec 25, Jan 1</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- #endregion -->
+          <!-- #region now-on-view -->
+
+          <section class="now-on-view" id="now-on-view">
+            <div class="section-labels">
+              <h2 class="section-title">Now On View</h2>
+              <p class="section-description">Explore exhibition gallery guides, videos, articles, and more.</p>
+            </div>
+
+            <div class="now-on-view__items">
+              <article class="now-on-view__item">
+                <div class="now-on-view__block">
+                  <div class="now-on-view__photos">
+                    <a
+                      href="#explore-online"
+                      class="now-on-view__link now-on-view__link--wide"
+                    >
+                      <img
+                        class="now-on-view__photo"
+                        src="./assets/on-view-first-block-desktop-PDJ2AQv9.png"
+                        alt="European-paingting"
+                      />
+                    </a>
+
+                    <a
+                      href="#explore-online"
+                      class="now-on-view__link now-on-view__link--square"
+                    >
+                      <img
+                        class="now-on-view__photo"
+                        src="./assets/on-view-first-block-2-desktop-BdloGy_-.png"
+                        alt="European-paingting#2"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="now-on-view__description">
+                    <h3 class="now-on-view__name">
+                      A New Look at Old Masters
+                    </h3>
+
+                    <p>December 12, 2020 – Through Spring 2023</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="now-on-view__item">
+                <div class="now-on-view__block">
+                  <div class="now-on-view__photos now-on-view__photos--x3">
+                    <a
+                      href="#explore-online"
+                      class="
+                        now-on-view__link
+                        now-on-view__link--square
+                        now-on-view__link--square--tablet
+                      "
+                    >
+                      <img
+                        src="./assets/on-view-second-block-tablet-BQ_rG651.png"
+                        alt="Painting"
+                        class="now-on-view__photo"
+                      />
+                    </a>
+
+                    <a
+                      href="#explore-online"
+                      class="
+                        now-on-view__link
+                        now-on-view__link--square
+                        now-on-view__link--square--tablet
+                      "
+                    >
+                      <img
+                        src="./assets/on-view-second-block-2-tablet-9XI28-WD.png"
+                        alt="Painting#2"
+                        class="now-on-view__photo"
+                      />
+                    </a>
+
+                    <a
+                      href="#explore-online"
+                      class="
+                        now-on-view__link
+                        now-on-view__link--square
+                        now-on-view__link--number--3
+                      "
+                    >
+                      <img
+                        src="./assets/on-view-second-block-3-desktop-BBaO7F2J.png"
+                        alt="Painting#3"
+                        class="now-on-view__photo"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="now-on-view__description">
+                    <h3 class="now-on-view__name">
+                      Bodhisattvas of Wisdom, Compassion, and Power
+                    </h3>
+
+                    <p>March 27, 2021 – October 30, 2022</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="now-on-view__item">
+                <div class="now-on-view__block">
+                  <div class="now-on-view__photos">
+                    <a
+                      href="#explore-online"
+                      class="now-on-view__link now-on-view__link--square"
+                    >
+                      <img
+                        src="./assets/on-view-third-block-tablet-CDBQCR_6.png"
+                        alt="European-paingting"
+                        class="now-on-view__photo"
+                      />
+                    </a>
+
+                    <a
+                      href="#explore-online"
+                      class="now-on-view__link now-on-view__link--wide"
+                    >
+                      <img
+                        src="./assets/on-view-third-block-2-desktop-CxlQYIli.png"
+                        alt="European-paingting2"
+                        class="now-on-view__photo"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="now-on-view__description">
+                    <h3 class="now-on-view__name">
+                      Inspiring Walt Disney: The Animation of French Decorative Arts
+                    </h3>
+
+                    <p>December 10, 2021 – March 6, 2022</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="button-container now-on-view__button-block">
+              <button class="button-container__button now-on-view__button">View all exhibitions</button>
+            </div>
+          </section>
+
+          <!-- #endregion -->
+          <!-- #region explore-online -->
+
+          <section class="explore-online" id="explore-online">
+            <h2 class="section-title">More to Explore Online</h2>
+
+            <div class="explore-online__items">
+              <article class="explore-online__item">
+                <a href="#">
+                  <img
+                    src="./assets/collection-areas-DlgPLNKX.png"
+                    alt="our-collection-photo"
+                    class="explore-online__photo"
+                  />
+                </a>
+
+                <h3 class="explore-online__name">Collection Areas</h3>
+                <p class="explore-online__description">These collection areas study, exhibit, and care for the objects in The Met collection.</p>
+              </article>
+
+              <article class="explore-online__item">
+                <a href="#">
+                  <img
+                    src="./assets/travel-Cv9i-xmH.png"
+                    alt="our-collection-photo"
+                    class="explore-online__photo"
+                  />
+                </a>
+
+                <h3 class="explore-online__name">Travel</h3>
+                <p class="explore-online__description">Travel with The Met connects the Museum's wide and diverse audience to art, inspiration, and historical perspective.</p>
+              </article>
+
+              <article class="explore-online__item">
+                <a href="#">
+                  <img
+                    src="./assets/virtual-group-tours-Cr89PNMK.png"
+                    alt="our-collection-photo"
+                    class="explore-online__photo"
+                  />
+                </a>
+
+                <h3 class="explore-online__name">Virtual group tours</h3>
+                <p class="explore-online__description"> Request a guided tour, reserve admission and lead your own small group, or request a live virtual tour led by a Museum guide.</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- #endregion -->
+          <!-- #region contacts -->
+
+          <section class="contacts" id="contacts">
+            <div class="contacts__items">
+              <h2 class="section-title">Contact us</h2>
+
+              <div class="contacts__wrapper">
+                <article class="contacts__item contacts__item--address">
+                  <h3 class="contacts__name">The Met Fifth Avenue</h3>
+
+                  <p class="contacts__section-name">Phone</p>
+                  <a class="contacts__phone" href="tel:+1 212-535-7710">+1 212-535-7710</a>
+
+                  <p class="contacts__section-name">Address</p>
+                  <a
+                    class="contacts__address"
+                    href="https://www.google.com/maps/place/1000+5th+Ave,+New+York,+NY+10028,+%D0%A1%D0%A8%D0%90/"
+                    target="_blank"
+                  >
+                    <p>
+                      1000 Fifth Avenue
+                      <br>
+                      New York, NY 10028
+                    </p>
+                  </a>
+                </article>
+
+                <article class="contacts__item contacts__item--address">
+                  <h3 class="contacts__name">The Met Cloisters</h3>
+
+                  <p class="contacts__section-name">Phone</p>
+                  <a class="contacts__phone" href="tel:+1 212-923-3700">+1 212-923-3700</a>
+
+                  <p class="contacts__section-name">Address</p>
+                  <a
+                    class="contacts__address"
+                    href="https://www.google.com/maps/place/99+Margaret+Corbin+Dr,+New+York,+NY+10040,+%D0%A1%D0%A8%D0%90/"
+                    target="_blank"
+                  >
+                    <p>
+                      99 Margaret Corbin Drive
+                      <br>
+                      Fort Tryon Park
+                      <br>
+                      New York, NY 10040
+                    </p>
+                  </a>
+                </article>
+
+                <article class="contacts__item contacts__item--form">
+                  <form
+                    onsubmit="this.reset(); return false;"
+                    class="contacts__form"
+                  >
+                    <input
+                      type="text"
+                      class="contacts__form-input"
+                      placeholder="Name"
+                      required
+                    >
+
+                    <input
+                      type="email"
+                      class="contacts__form-input"
+                      placeholder="Email"
+                      required
+                    >
+
+                    <textarea
+                      class="contacts__form-input contacts__form-input--textarea"
+                      placeholder="Message"
+                      required
+                    ></textarea>
+
+                    <div class="button-container">
+                      <button class="button-container__button">Send</button>
+                    </div>
+                  </form>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- #endregion -->
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer"></footer>
+  </body>
+</html>
